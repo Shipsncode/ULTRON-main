@@ -48,3 +48,6 @@ desktop.ini
 logs/
 downloads/
 screenshots/
+
+# Local API keys and settings (never commit)
+config/api_keys.json
